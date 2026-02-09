@@ -41,7 +41,7 @@ npm run preview
 ## Project Structure
 
 
-src/
+     src/
     main.jsx            
     App.jsx            # Root component — state, localStorage, CRUD
     index.css           # Global styles + themes
