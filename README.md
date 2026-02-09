@@ -40,16 +40,19 @@ npm run preview
 
 ## Project Structure
 
+```
+src/
+    main.jsx                # React entry point
+    App.jsx                 # Root component — state, localStorage, CRUD
+    index.css               # Global styles + themes
 
-     src/
-    main.jsx            
-    App.jsx            # Root component — state, localStorage, CRUD
-    index.css           # Global styles + themes
-    
     components/
-        AddTodo.jsx       # Text input + Add button
-        TodoList.jsx      # Renders list of TodoItems
-        TodoItem.jsx      # Single todo — toggle, edit, delete
-        FilterBar.jsx     # All / Active / Completed tabs
-        ThemeToggle.jsx   # Light / Dark mode switch
+        AddTodo.jsx         # Text input + Add button
+        TodoList.jsx        # Renders list of TodoItems
+        TodoItem.jsx        # Single todo — toggle, edit, delete
+        FilterBar.jsx       # All / Active / Completed tabs
+        ThemeToggle.jsx     # Light / Dark mode switch
+        SaveToast.jsx       # Save notification toast
+        Icons.jsx           # SVG icon components
+```
 
